@@ -32,6 +32,11 @@ def ask(prompt, system_file="prompts/system.txt", effort=None, seed=None):
     tm = r.get("timings", {})                      # llama-server's own speed stats
 
     rec = {
+	"system": system,
+	"sampling": SAMPLING,
+	"finish_reason": r["choices"][0].get("finish_reason"),
+	"prompt_tokens": r.get("usage", {}).get("prompt_tokens"),
+	"timings": tm or r.get("stats"),
         "ts": time.time(),
         "rig": RIG,
         "model": model_name(),
