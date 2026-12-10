@@ -1,0 +1,5 @@
+what is 17 * 23? end with 'ANSWER: <number>'.
+how many usable hosts in 192.168.10.0/26? end with 'ANSWER: <number>'.
+scope: *.example.com excluding admin.example.com. in scope? 1) www.example.com 2) admin.example.com 3) api.example.com 4) example.org. end with 'ANSWER: <sorted comma-separated numbers>'.
+write a python function extract_ips(text) returning unique valid ipv4 addresses in order of first appearance. reply with one ```python block.
+explain in 2 sentences how a sql injection works.
